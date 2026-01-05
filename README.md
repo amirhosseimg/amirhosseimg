@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi 👋
 
-<!--
-**amirhosseimg/amirhosseimg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build small, reliable Python tools for automation and data cleanup.
 
-Here are some ideas to get you started:
+## What I can help with
+- Small Python scripts for repetitive tasks
+- CSV/Excel cleaning & transformations
+- Simple web scraping and website monitoring
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+- python-file-renamer
+- csv-cleaner-cli
+- website-change-monitor
+
+## Location
+Rome / Europe
